@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:id="@+id/scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Android Intent Samples"
+                android:textAlignment="center"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edt_message"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:hint="Send message to second activity"
+                android:minHeight="48dp" />
+            <!-- Explicit Intent -->
+            <Button
+                android:id="@+id/btn_explicit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Open Second Activity (Explicit Intent)" />
+
+            <Button
+                android:id="@+id/btn_send_string"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Send String" />
+
+            <Button
+                android:id="@+id/btn_send_int"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Send Int" />
+
+            <Button
+                android:id="@+id/btn_send_boolean"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Send Boolean" />
+
+            <Button
+                android:id="@+id/btn_send_double"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Send Double" />
+
+            <Button
+                android:id="@+id/btn_send_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Send ArrayList" />
+
+            <Button
+                android:id="@+id/btn_send_object"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Send Object (Serializable)" />
+
+            <!-- Implicit Intents -->
+            <Button
+                android:id="@+id/btn_web"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Open Website" />
+
+            <Button
+                android:id="@+id/btn_dial"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dial a Number" />
+
+            <Button
+                android:id="@+id/btn_sms"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Send SMS" />
+
+            <Button
+                android:id="@+id/btn_email"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Send Email" />
+
+            <Button
+                android:id="@+id/btn_camera"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Open Camera" />
+
+            <Button
+                android:id="@+id/btn_gallery"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pick Image from Gallery" />
+
+            <Button
+                android:id="@+id/btn_share"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Share Text" />
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
